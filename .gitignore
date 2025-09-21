@@ -1,0 +1,19 @@
+# .gitignore
+
+# Data and Model Artifacts (Tracked by DVC)
+data/
+models/
+reports/
+
+# Python specific
+__pycache__/
+*.pyc
+venv/
+*.env
+
+# Notebook checkpoints
+.ipynb_checkpoints
+
+# DVC local files
+.dvc/cache
+.dvc/tmp
